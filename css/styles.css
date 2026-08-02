@@ -1,0 +1,49 @@
+.container{
+    width: 680px;
+    height: 450px;
+    background-color: #62748E;
+    border: 2px solid #000;
+    margin: 10px;
+}
+.caja-1{
+    width: 200px;
+    height: 200px;
+    background-color: #36BBA7;
+    border: 2px solid #000;
+    margin: 10px;
+    display: inline-block;
+}
+.caja-2{
+    width: 200px;
+    height: 200px;
+    background-color: #F6339A;
+    border: 2px solid #000;
+    margin: 10px;
+    display: inline-block;
+}
+.caja-3{
+    width: 200px;
+    height: 200px;
+    background-color: #BB4D1A;
+    border: 2px solid #000;
+    margin: 10px;
+    display: inline-block;
+}
+.caja-4{
+    width: 655px;
+    height: 200px;
+    background-color: #F6D633;
+    border: 2px solid #000;
+    margin: 10px;
+    display: inline-block;
+}
+.caja-5{
+    position: fixed;
+    width: 200px;
+    height: 200px;
+    background-color: #9AE630;
+    border: 2px solid #000;
+    margin: 10px;
+    padding: 10px 20px;
+}
+    
